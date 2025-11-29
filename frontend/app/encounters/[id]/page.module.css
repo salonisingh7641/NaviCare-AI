@@ -1,0 +1,151 @@
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+  color: #0f172a;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.sub {
+  color: #475569;
+  margin: 4px 0 0;
+}
+
+.link {
+  color: #4338ca;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.07);
+}
+
+.panel h3 {
+  margin: 0 0 8px;
+}
+
+.panel label {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.panel textarea,
+.panel input {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  background: #f8fafc;
+  min-height: 48px;
+}
+
+.panel textarea {
+  min-height: 96px;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.radio {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.panel button {
+  border: none;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.panel button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.outline {
+  background: #eef2ff;
+  color: #4338ca;
+  border: 1px solid #c7d2fe;
+}
+
+.primary {
+  background: linear-gradient(120deg, #60a5fa, #a78bfa);
+  color: #0f172a;
+  box-shadow: 0 10px 25px rgba(96, 165, 250, 0.35);
+}
+
+.panelHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.draftBox {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 12px;
+  white-space: pre-wrap;
+  color: #0f172a;
+}
+
+.hint {
+  margin-top: 8px;
+  color: #065f46;
+  font-weight: 700;
+}
+
+.muted {
+  color: #64748b;
+  margin: 6px 0 0;
+}
+
+@media (max-width: 720px) {
+  .container {
+    padding: 16px;
+  }
+}

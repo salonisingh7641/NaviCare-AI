@@ -1,0 +1,234 @@
+.shell {
+  min-height: 100vh;
+  padding: 32px 24px;
+  background: radial-gradient(circle at 20% 20%, #1f2937, #0b1224 50%),
+    linear-gradient(135deg, #0b1224, #0f172a);
+  color: #e2e8f0;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  margin: 6px 0 8px;
+  font-size: 2rem;
+  color: #f8fafc;
+}
+
+.sub {
+  margin: 0;
+  color: #cbd5e1;
+  max-width: 720px;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: #a5b4fc;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.badge {
+  background: linear-gradient(120deg, #60a5fa, #a78bfa);
+  color: #0b1224;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.inputs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  color: #f8fafc;
+}
+
+.label {
+  display: grid;
+  gap: 6px;
+  color: #e2e8f0;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+select,
+input {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.variantRow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.active {
+  background: linear-gradient(120deg, #60a5fa, #a78bfa);
+  color: #0b1224;
+  border-color: transparent;
+}
+
+.eta {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #f8fafc;
+  margin: 6px 0;
+}
+
+.highlight {
+  color: #fbbf24;
+  font-weight: 800;
+  margin: 8px 0;
+}
+
+.meta {
+  color: #cbd5e1;
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+.progressRow {
+  margin: 12px 0 16px;
+}
+
+.progressBar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(120deg, #60a5fa, #a78bfa);
+  border-radius: 999px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 10px;
+}
+
+.stepCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.1s ease;
+}
+
+.stepCard:hover {
+  transform: translateY(-1px);
+  border-color: #60a5fa;
+}
+
+.stepHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.tag {
+  background: rgba(96, 165, 250, 0.16);
+  color: #bfdbfe;
+  border: 1px solid rgba(96, 165, 250, 0.4);
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.index {
+  color: #cbd5e1;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.detail {
+  color: #cbd5e1;
+  margin: 6px 0 4px;
+  min-height: 54px;
+}
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.statusText {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.done {
+  border-color: rgba(52, 211, 153, 0.6);
+  background: rgba(52, 211, 153, 0.08);
+}
+
+.done.dot {
+  background: #34d399;
+}
+
+.active.dot {
+  background: #60a5fa;
+}
+
+.pending.dot {
+  background: #475569;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+  }
+}

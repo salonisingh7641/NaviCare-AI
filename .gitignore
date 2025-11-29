@@ -1,0 +1,14 @@
+.env
+/env
+
+# Frontend (Next.js) artifacts
+/frontend/node_modules
+/frontend/.pnp
+/frontend/.pnp.js
+/frontend/coverage
+/frontend/.next/
+/frontend/out/
+/frontend/build
+/frontend/*.log
+/frontend/.DS_Store
+/frontend/*.local

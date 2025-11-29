@@ -1,0 +1,120 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 20% 20%, #e5f0ff, #f4f8ff),
+    linear-gradient(135deg, #0f172a, #1e293b);
+  padding: 24px;
+  color: #e2e8f0;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  padding: 32px;
+  width: min(420px, 100%);
+  backdrop-filter: blur(10px);
+}
+
+.header h1 {
+  margin: 8px 0 4px;
+  font-size: 1.8rem;
+  color: #f8fafc;
+}
+
+.header p {
+  color: #cbd5e1;
+  margin: 0;
+}
+
+.badge {
+  display: inline-block;
+  background: linear-gradient(120deg, #60a5fa, #a78bfa);
+  color: #0f172a;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0 10px;
+}
+
+.form label {
+  display: grid;
+  gap: 6px;
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.form input {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, transform 0.1s ease;
+}
+
+.form input:focus {
+  border-color: #60a5fa;
+  transform: translateY(-1px);
+}
+
+.form button {
+  margin-top: 4px;
+  background: linear-gradient(120deg, #60a5fa, #a78bfa);
+  color: #0f172a;
+  font-weight: 700;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+.form button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(96, 165, 250, 0.35);
+}
+
+.hint {
+  margin-top: 12px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px dashed rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  color: #cbd5e1;
+}
+
+.hint code {
+  display: inline-block;
+  background: rgba(15, 23, 42, 0.6);
+  padding: 4px 8px;
+  border-radius: 8px;
+  color: #bfdbfe;
+  margin: 2px 0;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+.success {
+  color: #34d399;
+  font-weight: 700;
+  margin: 6px 0 0;
+}
+
+.error {
+  color: #fca5a5;
+  font-weight: 700;
+  margin: 6px 0 0;
+}
